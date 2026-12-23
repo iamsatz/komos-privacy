@@ -13,5 +13,113 @@ a{color:var(--accent)} code{font-size:14px;background:var(--line);padding:1px 5p
 th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 10px 8px 0} th{color:var(--muted);font-weight:600}
 </style></head><body><main>
 <h1><span class=dot></span>Kōmos privacy policy</h1>
-<p><strong>Effective date:</strong> 11 October 2026 (updated for Daily routes and Trips)<br><strong>App:</strong> Kōmos (package <code>com.komos.Komos</code>)<br><strong>Contact:</strong> <a href="mailto:satishkumar.2163@gmail.com">satishkumar.2163@gmail.com</a></p><h2>The short version</h2><ul><li>Kōmos has no accounts, no sign-in, no ads, no analytics and no crash-reporting service.</li><li>Kōmos has no server. Nothing you do in the app is sent to us.</li><li>To show the weather for where you are, the app sends a location (a pair of coordinates, or a place name you typed) straight from your phone to a few public weather and map services listed below. That is all that leaves your phone.</li><li>Your settings and saved places stay on your phone.</li></ul><h2>What leaves your phone, and why</h2><div class=t><table><thead><tr><th>What is sent</th><th>Sent to</th><th>Why</th><th>When</th></tr></thead><tbody><tr><td>The coordinates of your current spot, a saved place, or a city you chose</td><td>Open-Meteo (<code>api.open-meteo.com</code>, <code>air-quality-api.open-meteo.com</code>)</td><td>To get the forecast and the air quality for that spot</td><td>Each time the weather refreshes, and once before the 7 AM morning brief (for your Home place)</td></tr><tr><td>The same coordinates</td><td>OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>)</td><td>To turn coordinates into a place name such as "Kompally, Hyderabad"</td><td>When the app names a new spot</td></tr><tr><td>The same coordinates, or the city name you type in the search box</td><td>Your phone's built-in Android place-name service (on most phones this is run by Google)</td><td>Same: place names, and finding the city you searched for</td><td>When the app names a spot, or when you search for a city</td></tr><tr><td>The city name you typed, if the phone's own service found nothing</td><td>OpenStreetMap Nominatim</td><td>To find the city you searched for</td><td>Only when you search for a city</td></tr><tr><td>Nothing but the request itself (the service sees your internet address)</td><td>ipwho.is, then ipapi.co if the first does not answer</td><td>To guess your city from your internet address</td><td>Only if you have not allowed location and have not chosen a city, or your phone cannot find its position within 8 seconds</td></tr><tr><td>Your start and end points (coordinates) and the time you plan to leave</td><td>TomTom (<code>api.tomtom.com</code>)</td><td>To find routes, travel times and traffic for Daily routes and Trips</td><td>Only when you plan or open a route or a trip, and before a morning brief for a saved route</td></tr><tr><td>The part of the map being shown (no personal data; the service sees your internet address)</td><td>OpenFreeMap (<code>tiles.openfreemap.org</code>)</td><td>To draw the route map</td><td>Only when a route map is on screen</td></tr><tr><td>A plain connection check, no data</td><td>Open-Meteo (<code>api.open-meteo.com</code>)</td><td>To see whether you are online during first-time setup</td><td>Only during setup</td></tr></tbody></table></div><p>Every request uses an encrypted connection (HTTPS).</p><p>Like any internet request, each of these services can see your phone's internet address when the app contacts it. Kōmos does not control how long these services keep their own logs. Their privacy policies:</p><ul><li>Open-Meteo: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li><li>OpenStreetMap Foundation (Nominatim): <a href="https://osmfoundation.org/wiki/Privacy_Policy">https://osmfoundation.org/wiki/Privacy_Policy</a></li><li>ipwho.is: <a href="https://ipwhois.io/privacy">https://ipwhois.io/privacy</a></li><li>ipapi.co: <a href="https://ipapi.co/privacy/">https://ipapi.co/privacy/</a></li><li>Google (Android location and place names): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li></ul><h2>Your location</h2><p>Kōmos asks for location permission once, during setup. You can say yes ("Precise" or "Approximate"), or choose a city instead.</p><ul><li>Kōmos uses location only while the app is open on your screen. It never asks for location in the background.</li><li>Your phone's position comes from Google Play services on your phone (the "fused location" service). How Google handles location on your phone is set in your phone's own location settings.</li><li>The 7 AM morning brief uses your saved Home place (or the last place the app showed), not your live position.</li><li>Kōmos never sells, shares for advertising, or builds a history of your location. It does not keep a list of where you have been.</li></ul><p>You can change location permission at any time in your phone's Settings → Apps → Kōmos → Permissions.</p><h2>What stays on your phone</h2><p>Kōmos keeps these on your phone only, in the app's private storage:</p><ul><li>Your settings: °C or °F, which insights are on, morning brief on or off and its time, who you are (for example "Employee"), whether setup is finished.</li><li>Your saved places (Home, Work, Favourites) with their coordinates, your saved daily routes and trips, and the last few cities you chose.</li><li>The last weather forecast it downloaded, so the app can show something when you are offline.</li><li>The time you last opened the app, used to time the morning brief.</li></ul><p>If your phone's Google backup is turned on, Android may include this app data in your own backup, the same as for other apps. Uninstalling Kōmos, or Settings → Apps → Kōmos → Storage → Clear storage, deletes all of it. Because Kōmos has no server, there is nothing for us to delete on our side.</p><h2>Notifications</h2><p>If you allow notifications, Kōmos shows a morning brief at 7 AM (or the time you pick) in your Home place's time zone. The brief is written on your phone from the forecast; no message is sent through any Kōmos server.</p><h2>Children</h2><p>Kōmos is a general weather app and is not directed at children under 13.</p><h2>Daily routes and Trips</h2><ul><li>When you plan a route or a trip, the app sends the start and end points and the time you plan to leave to TomTom to find routes and check traffic. Your saved routes and trips stay on your phone. TomTom privacy policy: <a href="https://www.tomtom.com/privacy/">https://www.tomtom.com/privacy/</a></li><li>The route map loads map pictures from OpenFreeMap, which sees which part of the map is being viewed. No account and no key are involved. Map data © OpenStreetMap contributors. <a href="https://openfreemap.org/">https://openfreemap.org/</a></li></ul><h2>Changes</h2><p>If this policy changes, the new version will be posted at this address with a new effective date.</p><h2>Contact</h2><p>Questions: <a href="mailto:satishkumar.2163@gmail.com">satishkumar.2163@gmail.com</a></p>
+<p><strong>Effective date:</strong> 23 December 2026<br />
+<strong>Apps:</strong> Kōmos for Mac, iPhone and Android<br />
+<strong>Contact:</strong> <a href="mailto:satishkumar.2163@gmail.com"><span>satishkumar.2163@gmail.com</span></a></p>
+<h2 id="about-kōmos">About Kōmos</h2>
+<p>Kōmos is a weather insights app. It turns the forecast into simple suggestions for your day, such as when to walk or carry an umbrella.</p>
+<p>It is made by a designer with the help of AI coding tools, and its illustrations are AI-generated. That is how the app was made. Kōmos does not send your location, searches or tickets to any AI chat or image service.</p>
+<h2 id="the-short-version">The short version</h2>
+<ul>
+<li>Kōmos has no accounts, no ads, and no analytics or crash reporting of its own.</li>
+<li>Kōmos has no server. Nothing you do in the app is sent to us.</li>
+<li>To show weather, places and routes, the app sends locations and searches straight from your device to the services below.</li>
+<li>On Android, Google's ticket reader also sends Google some technical details.</li>
+<li>Your settings, saved places, routes and trips are stored on your device, not with us.</li>
+</ul>
+<h2 id="what-is-sent-and-to-whom">What is sent, and to whom</h2>
+<div class=t><table>
+<thead>
+<tr class="header">
+<th>Service</th>
+<th>What it gets</th>
+<th>Why</th>
+<th>Apps</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Open-Meteo</td>
+<td>Coordinates of where you are or the city you chose. On phones, also saved places and points along routes and trips, and town names on a trip</td>
+<td>Forecast and air quality</td>
+<td>All</td>
+</tr>
+<tr class="even">
+<td>OpenStreetMap Nominatim</td>
+<td>Coordinates. On Android, also your search text and a rough area, if other searches find nothing</td>
+<td>Place names</td>
+<td>All</td>
+</tr>
+<tr class="odd">
+<td>ipwho.is, or ipapi.co as a backup</td>
+<td>Only your internet address</td>
+<td>To guess your city when location is off or can't be found</td>
+<td>All</td>
+</tr>
+<tr class="even">
+<td>Apple Maps and Apple place names</td>
+<td>Coordinates, what you type in search, and the area around the place shown. On iPhone, also route start, end, travel mode and time, and the map area on screen</td>
+<td>Place names, search, routes and maps</td>
+<td>Mac, iPhone</td>
+</tr>
+<tr class="odd">
+<td>Google Places</td>
+<td>What you type, from the third letter, the location of the place shown, a random session ID, the app's name and signature, and the place you pick</td>
+<td>Place search</td>
+<td>Android</td>
+</tr>
+<tr class="even">
+<td>Android place name service (run by Google on most phones)</td>
+<td>Coordinates or typed place names</td>
+<td>Place names, backup search</td>
+<td>Android</td>
+</tr>
+<tr class="odd">
+<td>TomTom</td>
+<td>Route start, end and stops, and leaving time</td>
+<td>Routes and traffic</td>
+<td>Android</td>
+</tr>
+<tr class="even">
+<td>OpenFreeMap</td>
+<td>The map area on screen</td>
+<td>Route map</td>
+<td>Android</td>
+</tr>
+<tr class="odd">
+<td>Google ML Kit</td>
+<td>See "Tickets"</td>
+<td>Reading tickets</td>
+<td>Android</td>
+</tr>
+</tbody>
+</table></div>
+<p>Requests are encrypted. Each service can see your internet address, as with any website. We don't control how long they keep their own records. Kōmos does not sell your data or use it for ads.</p>
+<h2 id="your-location">Your location</h2>
+<p>Location is optional. You can choose a city instead.</p>
+<ul>
+<li><strong>iPhone and Android:</strong> Kōmos reads your position only while the app is open.</li>
+<li><strong>Mac:</strong> Kōmos runs in the menu bar, so it can read your Mac's position again while it is running, even when its window is closed.</li>
+</ul>
+<p>Kōmos asks for precise location to name your area correctly and to start routes from where you are.</p>
+<h2 id="when-the-app-is-closed">When the app is closed</h2>
+<p>Phones can still send saved locations, not your live position:</p>
+<ul>
+<li><strong>Widgets</strong> fetch weather for the city you chose, or the last place the app saved.</li>
+<li><strong>The morning brief</strong> fetches weather for your Home place or a saved route.</li>
+<li><strong>Saved routes on Android</strong> are checked with TomTom about an hour before you leave.</li>
+</ul>
+<h2 id="tickets-iphone-and-android">Tickets (iPhone and Android)</h2>
+<p>You can add a ticket by camera, photo or PDF. Kōmos reads it on your phone, does not send the picture anywhere, and does not keep it. The times and places you accept are saved in your trip.</p>
+<p>If you haven't picked the places yet, the station or town names on the ticket are looked up with Apple Maps on iPhone or Google Places on Android.</p>
+<p>On iPhone, Apple's tools read the ticket on the phone. On Android, Google's ML Kit does. Google says ML Kit collects device and app details, an identifier for the device or installation, and performance and error figures, for diagnostics and usage analytics. Google says this is encrypted and not passed to third parties.</p>
+<h2 id="what-stays-on-your-device">What stays on your device</h2>
+<p>Your settings, saved places, routes, trips, recent cities and the last forecast. Your device's own backup may include them. On a phone, deleting Kōmos removes them from the phone. We hold nothing, so there is nothing for us to delete.</p>
+<h2 id="notifications">Notifications</h2>
+<p>If you allow them, your device creates them itself. No Kōmos server is involved.</p>
+<h2 id="children">Children</h2>
+<p>Kōmos is a general weather app and is not directed at children under 13.</p>
+<h2 id="changes-and-contact">Changes and contact</h2>
+<p>A new version will appear on this page with a new date. Questions: <a href="mailto:satishkumar.2163@gmail.com"><span>satishkumar.2163@gmail.com</span></a></p>
+<p><strong>Their policies:</strong> <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>, <a href="https://ipwhois.io/privacy">ipwho.is</a>, <a href="https://ipapi.co/privacy/">ipapi.co</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.tomtom.com/privacy/">TomTom</a>, <a href="https://openfreemap.org/">OpenFreeMap</a></p>
 </main></body></html>
